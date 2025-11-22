@@ -1,0 +1,24 @@
+LOCUS       Example_Gene              18 bp    DNA              UNK 01-JAN-1980
+DEFINITION  seq1 Example DNA sequence.
+ACCESSION   seq1
+VERSION     seq1
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+FEATURES             Location/Qualifiers
+ORIGIN
+        1 atgctagcta gctagctg
+//
+LOCUS       Example_Gene              13 bp    DNA              UNK 01-JAN-1980
+DEFINITION  seq2 Another sequence.
+ACCESSION   seq2
+VERSION     seq2
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+FEATURES             Location/Qualifiers
+ORIGIN
+        1 gggctaacgt tag
+//
